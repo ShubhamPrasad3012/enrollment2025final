@@ -196,7 +196,7 @@ const Landing: React.FC = () => {
 </motion.button>
 
 <motion.button
-  onClick={handleLogin}
+  onClick={() => navigate("/domain")}
   disabled={loading}
   className={`text-white text-2xl mt-[5vh] hidden lg:block ${
     loading ? "opacity-50 cursor-not-allowed" : ""
